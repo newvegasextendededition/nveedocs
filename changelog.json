@@ -1,5 +1,15 @@
 [
   {
+    "title": "25.12.26",
+    "description": [
+      "Новый лаунчер.",
+      "Обязательно установите это обновление, даже если лаунчер пишет, что у следующих обновлений нет файлов."
+    ],
+    "files": {
+      "https://github.com/newvegasextendededition/nveedocs/raw/refs/heads/main/updates/25.12.26/update.7z": "7921839160872723242"
+    }
+  },
+  {
     "title": "08.07.26",
     "description": [
       "Обновил Stewie Tweaks.",
