@@ -1,8 +1,15 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "url": "https://github.com/newvegasextendededition/nveedocs/raw/refs/heads/main/FalloutNVLauncher.exe",
-  "hash": "326509396172719913",
+  "hash": "8218011921586114373",
   "changelog": [
+    {
+      "title": "0.1.5",
+      "description": [
+        "Исправил ошибку игры «Устройство хранения недоступно» при сохранении, если Windows закрыла доступ к папке сохранений: лаунчер сам восстанавливает права, а если не вышло, подсказывает, что сделать.",
+        "Исправил восстановление прав на папку USVFS для Mod Organizer: на русской Windows оно не работало."
+      ]
+    },
     {
       "title": "0.1.4",
       "description": [
