@@ -1,8 +1,15 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "url": "https://github.com/newvegasextendededition/nveedocs/raw/refs/heads/main/FalloutNVLauncher.exe",
-  "hash": "11113508051748574598",
+  "hash": "326509396172719913",
   "changelog": [
+    {
+      "title": "0.1.4",
+      "description": [
+        "Исправил ошибку обновления, если прошлая загрузка оборвалась: теперь она начинается заново сама.",
+        "Исправил бегущую строку, которая при запуске на мгновение появлялась на экране раньше времени."
+      ]
+    },
     {
       "title": "0.1.3",
       "description": [
