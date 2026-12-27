@@ -1,8 +1,15 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "url": "https://github.com/newvegasextendededition/nveedocs/raw/refs/heads/main/FalloutNVLauncher.exe",
-  "hash": "8218011921586114373",
+  "hash": "4001374233810249974",
   "changelog": [
+    {
+      "title": "0.1.6",
+      "description": [
+        "Исправил уведомление о порядке плагинов: Mod Organizer открывался поверх него, теперь он открывается после закрытия уведомления.",
+        "Если восстановление порядка плагинов отключено, при включении мода в лаунчере его плагины теперь тоже включаются. Раньше их нужно было включать вручную в Mod Organizer."
+      ]
+    },
     {
       "title": "0.1.5",
       "description": [
