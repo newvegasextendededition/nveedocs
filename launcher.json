@@ -1,8 +1,19 @@
 {
-  "version": "0.1.10",
+  "version": "0.1.11",
   "url": "https://github.com/newvegasextendededition/nveedocs/raw/refs/heads/main/FalloutNVLauncher.exe",
-  "hash": "3368360437692357730",
+  "hash": "2948669008852620998",
   "changelog": [
+    {
+      "title": "0.1.11",
+      "description": [
+        "Исправил блокировку лаунчера после вылета игры.",
+        "Если игра или Mod Organizer не закрывается, лаунчер теперь пишет об этом.",
+        "Кнопки закрытия игры и Mod Organizer работают с клавиатуры и геймпада.",
+        "Настройки графики из FalloutCustom.ini теперь сами переносятся в основные ini игры. Ваши значения сохранятся.",
+        "«Сбросить настройки» теперь сбрасывает всё, включая FalloutCustom.ini, исправление звука и Flip Model.",
+        "Исправил неточные подсказки."
+      ]
+    },
     {
       "title": "0.1.10",
       "description": [
