@@ -1,62 +1,82 @@
 [
   {
     "title": "ВЫЛЕТАЕТ/НЕ ЗАПУСКАЕТСЯ ИГРА, ЧТО ДЕЛАТЬ?",
-    "description": "Для начала восстановить порядок загрузки (см. третий вопрос этого раздела).\nЗапустить cmd от админа, прописать \"sfc /scannow\" без кавычек, нажать Enter.\nЗакрыть сторонние программы - FPS Monitor, антивирусы, оверлеи и утилиты от производителей периферии.\nВылетает при старте новой игры/запуске - включить рендер D3D9 или UHD Bypass в лаунчере.\nНе запускается - скачать, распаковать, запустить от админа directxcleaner.bat, перезагрузиться: [link=https://github.com/newvegasextendededition/nveedocs/raw/refs/heads/main/directxcleaner.7z]DirectXCleaner[link]\nВылетает при загрузке в меню - скачать и установить: [link=https://aka.ms/vc14/vc_redist.x86.exe]Последний Visual C++ Redist x86[link]\nИ [link=https://aka.ms/vc14/vc_redist.x64.exe]Последний Visual C++ Redist x64[link]\nВиснет с черным экраном - запускать в оконном, и если поможет, использовать: [link=https://legacy.borderlessgam.ing/BorderlessGaming9.6_admin_setup.exe]Borderless Gaming[link]\nВиснет после выхода из дома Дока - отключить кастомные текстуры в лаунчере.",
+    "description": "Сначала попробуйте общие шаги:\n1. Нажмите «Библиотеки» в лаунчере, дождитесь установки и перезагрузите ПК. Красный «!» на кнопке значит, что чего-то не хватает.\n2. Восстановите порядок загрузки (см. «Как восстановить порядок загрузки?»).\n3. Закройте сторонние программы: FPS Monitor, антивирусы, оверлеи и утилиты от производителей периферии.\n4. Запустите cmd от админа, введите sfc /scannow и нажмите Enter.\n\nЕсли не помогло, найдите свой случай:\n• Не запускается: скачайте и распакуйте [link=https://github.com/newvegasextendededition/nveedocs/raw/refs/heads/main/directxcleaner.7z]DirectXCleaner[link], запустите directxcleaner.bat от админа и перезагрузитесь.\n• Вылетает при запуске или старте новой игры: в «Настройках графики» выберите рендер D3D9 или Intel HD Graphics Bypass.\n• Вылетает при загрузке в меню: установите последний Visual C++ вручную, [link=https://aka.ms/vc14/vc_redist.x86.exe]x86[link] и [link=https://aka.ms/vc14/vc_redist.x64.exe]x64[link].\n• Виснет с черным экраном: см. «При запуске черный экран, что делать?».\n• Виснет после выхода из дома Дока: отключите «Кастомные текстуры» в «Настройках графики».",
     "image": null
   },
   {
     "title": "ИГРА СТАТТЕРИТ, ЧТО ДЕЛАТЬ?",
-    "description": "Проверить пропадут ли фризы в оконном режиме, если да то использовать: [link=https://legacy.borderlessgam.ing/BorderlessGaming9.6_admin_setup.exe]Borderless Gaming[link]\nИли отключить freesync для игры в панели управления AMD.",
+    "description": "1. В «Настройках графики» поставьте режим окна «Оконный». Если фризы пропали, играйте так вместе с [link=https://legacy.borderlessgam.ing/BorderlessGaming9.6_admin_setup.exe]Borderless Gaming[link].\n2. Если не помогло, отключите FreeSync для игры в панели управления AMD.",
     "image": null
   },
   {
     "title": "ПРИ ЗАПУСКЕ ЧЕРНЫЙ ЭКРАН, ЧТО ДЕЛАТЬ?",
-    "description": "Включить оконный без рамки или оконный режим, для оконного использовать - [link=https://legacy.borderlessgam.ing/BorderlessGaming9.6_admin_setup.exe]Borderless Gaming[link]\nИли отключить Flip Model если видеокарта Nvidia.",
+    "description": "Всё это находится в «Настройках графики»:\n1. Поставьте режим окна «Оконный без рамки» или «Оконный». Для оконного пригодится [link=https://legacy.borderlessgam.ing/BorderlessGaming9.6_admin_setup.exe]Borderless Gaming[link].\n2. Если видеокарта Nvidia, отключите Flip Model: с DXVK он ломает игру в полноэкранном режиме.",
+    "image": null
+  },
+  {
+    "title": "ТРЕЩИТ ЗВУК, ЧТО ДЕЛАТЬ?",
+    "description": "Включите «Исправление звука» в «Настройках игры». Если звук не трещит, включать не нужно.",
+    "image": null
+  },
+  {
+    "title": "НЕ СКАЧИВАЮТСЯ ОБНОВЛЕНИЯ, ЧТО ДЕЛАТЬ?",
+    "description": "1. Наведите курсор на значок рядом с версией в лаунчере: он покажет причину. Нажмите на него, чтобы попробовать ещё раз.\n2. Разрешите лаунчеру доступ в интернет в брандмауэре и антивирусе.\n3. Проверьте подключение и настройки VPN/Zapret'a. Если включён VPN, попробуйте отключить его или его Kill Switch.",
     "image": null
   },
   {
     "title": "ГДЕ ИМЕННО ЛЕЖАТ ВЕЩИ КУРЬЕРСКОГО АРСЕНАЛА?",
-    "description": "Tribal Pack: [link=https://fallout.fandom.com/ru/wiki/%D0%A8%D0%B0%D1%85%D1%82%D0%B0_%C2%AB%D0%9B%D0%B0%D0%BA%D0%B8_%D0%94%D0%B6%D0%B8%D0%BC%C2%BB]Шахта \"Лаки Джим\"[link]\nCaravan Pack: [link=https://fallout.fandom.com/ru/wiki/%D0%9A%D1%80%D0%B0%D1%82%D0%B5%D1%80_%D0%B2_%D0%9C%D0%B5%D1%81%D0%BA%D0%B8%D1%82%D1%81%D0%BA%D0%B8%D1%85_%D0%B3%D0%BE%D1%80%D0%B0%D1%85]Мотель Хелла[link]\nClassic Pack: [link=https://fallout.fandom.com/ru/wiki/%D0%A0%D0%B0%D0%B7%D0%B1%D0%B8%D1%82%D1%8B%D0%B9_%C2%AB%D0%A5%D0%B0%D0%B9%D0%B2%D0%B5%D0%B9%D0%BC%D0%B5%D0%BD%C2%BB]Разбитый \"Хайвеймен\"[link]\nMercenary Pack: [link=https://fallout.fandom.com/ru/wiki/%D0%A5%D0%B8%D0%B1%D0%B0%D1%80%D0%B0_%D0%91%D1%80%D0%B5%D0%B4%D0%BB%D0%B8]Хибара Бредли[link]",
+    "description": "• Tribal Pack: [link=https://fallout.fandom.com/ru/wiki/%D0%A8%D0%B0%D1%85%D1%82%D0%B0_%C2%AB%D0%9B%D0%B0%D0%BA%D0%B8_%D0%94%D0%B6%D0%B8%D0%BC%C2%BB]шахта «Лаки Джим»[link]\n• Caravan Pack: [link=https://fallout.fandom.com/ru/wiki/%D0%9A%D1%80%D0%B0%D1%82%D0%B5%D1%80_%D0%B2_%D0%9C%D0%B5%D1%81%D0%BA%D0%B8%D1%82%D1%81%D0%BA%D0%B8%D1%85_%D0%B3%D0%BE%D1%80%D0%B0%D1%85]мотель Хелла[link]\n• Classic Pack: [link=https://fallout.fandom.com/ru/wiki/%D0%A0%D0%B0%D0%B7%D0%B1%D0%B8%D1%82%D1%8B%D0%B9_%C2%AB%D0%A5%D0%B0%D0%B9%D0%B2%D0%B5%D0%B9%D0%BC%D0%B5%D0%BD%C2%BB]разбитый «Хайвеймен»[link]\n• Mercenary Pack: [link=https://fallout.fandom.com/ru/wiki/%D0%A5%D0%B8%D0%B1%D0%B0%D1%80%D0%B0_%D0%91%D1%80%D0%B5%D0%B4%D0%BB%D0%B8]хибара Бредли[link]",
     "image": null
   },
   {
     "title": "КАК ВОССТАНОВИТЬ ПОРЯДОК ЗАГРУЗКИ?",
-    "description": "Открываем Mod Organizer\nНажимаем на жёлтую стрелочку вверху СЛЕВА и выбираем \"Восстановить порядок\", потом повторяем то же самое с жёлтой стрелочкой вверху СПРАВА.",
+    "description": "Порядок плагинов лаунчер восстанавливает сам перед каждым запуском игры, если в «Настройках игры» включено «Автоматическое восстановление порядка плагинов».\n\nЧтобы восстановить всё вручную:\n1. Откройте Mod Organizer.\n2. Нажмите на жёлтую стрелочку вверху СЛЕВА и выберите «Восстановить порядок».\n3. Повторите то же самое с жёлтой стрелочкой вверху СПРАВА.",
     "image": "https://raw.githubusercontent.com/newvegasextendededition/newvegasextendededition.github.io/refs/heads/gh-pages/assets/images/install/presetChange.png"
   },
   {
     "title": "КАК ОГРАНИЧИТЬ FPS?",
-    "description": "Скачиваем и устанавливаем [link=https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/]RTSS[link]\nОткрываем его, нажимаешь зеленую кнопку \"Add\" снизу и добавляем FalloutNV.exe из папки куда установили сборку.\nНажимаем на пункт \"Framerate Limit\" и пишем нужное значение (не выше 120!).\nНажимаем снизу синюю кнопку \"Setup\".\nВключаем пассивное ожидание и синхр. переднего фронта как указано на скриншоте.\nВключаем пункт \"Start with Windows\" сверху и сворачиваем.",
+    "description": "1. Скачайте и установите [link=https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/]RTSS[link].\n2. Откройте его, нажмите снизу зелёную кнопку «Add» и добавьте FalloutNV.exe из папки, куда установили сборку.\n3. В пункте «Framerate Limit» укажите нужное значение: не выше 120, а лучше 60.\n4. Нажмите снизу синюю кнопку «Setup», включите пассивное ожидание и синхр. переднего фронта, как на скриншоте.\n5. Включите сверху «Start with Windows» и сверните программу.",
     "image": "https://raw.githubusercontent.com/newvegasextendededition/newvegasextendededition.github.io/refs/heads/gh-pages/assets/images/help/fpsLimit.png"
   },
   {
     "title": "МОИ МОДЫ ОТКЛЮЧАЮТСЯ, ЧТО ДЕЛАТЬ?",
-    "description": "Сборка автоматически восстанавливает порядок при каждом запуске, чтобы отключить это - зайдите в настройки сборки в лаунчере и выберите второй пункт.",
+    "description": "Перед каждым запуском игры лаунчер возвращает порядок плагинов сборки и выключает ESP/ESM, установленные вручную.\nЧтобы отключить это, снимите галочку «Автоматическое восстановление порядка плагинов» в «Настройках игры».\n\nСо своими модами помощь не оказывается!",
     "image": null
   },
   {
     "title": "ИГРА СЛИШКОМ БЫСТРАЯ/ВЫЛЕТАЕТ У СПУТНИКА ИЗ OWB/ГОРЫ БЛЭК, ЧТО ДЕЛАТЬ?",
-    "description": "Ограничьте FPS на 120, а лучше на 60. Например через [link=https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/]RTSS[link]",
+    "description": "Ограничьте FPS на 120, а лучше на 60, например через [link=https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/]RTSS[link]. Подробнее в «Как ограничить FPS?».",
     "image": null
   },
   {
     "title": "КАК ВЕРНУТЬ ВОЗМОЖНОСТЬ ИЗМЕНЯТЬ ДАЛЬНОСТЬ КАМЕРЫ КОЛЕСОМ МЫШИ?",
-    "description": "Придется отключить мод \"Advanced 3rd Person Camera\" в Mod Organizer'e. Не рекомендую, так как он исправляет баги, дает возможность смены вида плеча и детальную настройку камеры.",
+    "description": "Отключите мод «Advanced 3rd Person Camera» в Mod Organizer.\nНе рекомендую: он исправляет баги, позволяет менять плечо и детально настраивать камеру.",
     "image": null
   },
   {
     "title": "КАПЛИ КРОВИ НА ЭКРАНЕ АРТЕФАЧАТ, ЧТО ДЕЛАТЬ?",
-    "description": "Включать/выключать рендер DXVK.",
+    "description": "Смените рендер в «Настройках графики»: с D3D9 на DXVK или наоборот.",
     "image": null
   },
   {
     "title": "ПРИ ВЫХОДЕ В ПУСТОШЬ ВСЕ СИНЕЕ, ЧТО ДЕЛАТЬ?",
-    "description": "Отключайте Volumetric Fog в моде NVR (отключен по умолчанию) либо сам мод.",
+    "description": "Отключите Volumetric Fog в меню NVR (клавиша O в игре, по умолчанию он отключен) либо сам мод: «Настройки сборки», пункт «NVR - тени и тд.».",
     "image": null
   },
   {
     "title": "ОВЕРЛЕЙ СТИМА НЕ РАБОТАЕТ, ЧТО ДЕЛАТЬ?",
-    "description": "Запускайте стим от админа, и убедитесь что выставили правильную версию игры в настройках сборки.",
+    "description": "1. В «Настройках игры» выберите в пункте «Версия Steam» ту версию, которая есть у вас в Steam. С «Не использовать» оверлея не будет.\n2. Запустите Steam от админа.",
+    "image": null
+  },
+  {
+    "title": "КАК ИГРАТЬ БЕЗ MOD ORGANIZER?",
+    "description": "Включите «Запуск без Mod Organizer» в «Настройках игры». Файлы модов появятся в папке Data как жёсткие ссылки и не займут места на диске. Так игру можно запускать и из Steam.\nПри выключении папка Data станет такой, какой была.",
+    "image": null
+  },
+  {
+    "title": "КАК СБРОСИТЬ НАСТРОЙКИ?",
+    "description": "Кнопки находятся вверху «Настроек графики» и «Настроек игры»:\n• «Сбросить настройки» вернёт к настройкам сборки игру, графику, моды и список модов.\n• «Сбросить мод…» вернёт настройки одного мода.\n\nОтменить сброс нельзя!",
     "image": null
   },
   {
@@ -71,27 +91,27 @@
   },
   {
     "title": "КАК ИСПРАВИТЬ КОСУЮ МУШКУ ОРУЖИЯ?",
-    "description": "1. Сообщите мне об оружии с кривой мушкой в [link=https://discord.com/invite/cRqSMb34eU]Discord[link].\n2. Для самостоятельного исправления войдите в прицел, нажмите правый Shift и зажав левый Shift, ведите мушку до перекрестия на экране, после чего нажмите Enter.",
+    "description": "Сообщите мне об оружии с кривой мушкой в [link=https://discord.com/invite/cRqSMb34eU]Discord[link].\n\nЧтобы исправить самостоятельно:\n1. Войдите в прицел и нажмите правый Shift.\n2. Зажав левый Shift, ведите мушку до перекрестия на экране.\n3. Нажмите Enter.",
     "image": null
   },
   {
     "title": "КАК ОТРЕДАКТИРОВАТЬ ПАТТЕРН ОТДАЧИ ОРУЖИЯ?",
-    "description": "Держа оружие в руках нажмите Home + Enter.",
+    "description": "Держа оружие в руках, нажмите Home + Enter.",
     "image": null
   },
   {
     "title": "КАК ОТКРЫТЬ МЕНЮ КРАТКОЙ СВОДКИ?",
-    "description": "Нажать F8 во время игры.",
+    "description": "Нажмите F8 во время игры.",
     "image": null
   },
   {
     "title": "КАК СДЕЛАТЬ ИГРУ СВЕТЛЕЕ?",
-    "description": "Включите полноэкранный режим и измените яркость в настройках игры.",
+    "description": "1. В «Настройках графики» лаунчера поставьте режим окна «Полный экран». Включите рендер DXVK, иначе игра не будет нормально сворачиваться.\n2. Измените яркость в настройках самой игры.",
     "image": null
   },
   {
     "title": "ЧТО ТАКОЕ С/В, КРТУ, КРТ, ЗАВ?",
-    "description": "C/В - стоимость относительно веса. КРТУ - урон вместе с крит. уроном. КРТ - шанс крита. ЗАВ - шанс получить зависимость.",
+    "description": "• С/В - стоимость относительно веса.\n• КРТУ - урон вместе с крит. уроном.\n• КРТ - шанс крита.\n• ЗАВ - шанс получить зависимость.",
     "image": null
   }
 ]
